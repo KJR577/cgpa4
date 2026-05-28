@@ -1,0 +1,70 @@
+<html>
+<head>
+	<title>CGPA and SGPA calculator</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="cgpastyle.css">
+</head>
+<div class='divback' style="background-size: cover;background-attachment: fixed;">
+<center>
+<div id="div1">
+	<h1 id="header"> SGPA and CGPA Calculator</h1>
+	<h1 id="sgpa">SGPA calculation Table</h1>
+	<div id="div2">
+	<table border="4" id="table1" >
+		<tr id="head">
+			<b><td>SUB.NO</td> <td>SUB NAME</td> <td>CIA</td> <td>SEM</td> <td>Total</td> <td>Grade</td> <td> GP </td> <td>Credits</td></b>
+		</tr>
+		<tr >
+			<td>1</td> <td>Applied Physics - 2</td> <td ><input type="number" id="cia1" placeholder="Enter your CIA mark"></td> <td ><input type="number" id="sem1" placeholder="Enter your SEM mark"></td> <td id="total1"></td> <td id="g1"> </td> <td id="cr1"></td> <td id="cre1"></td> 
+	    </tr>
+	    <tr>
+			<td>2</td> <td>Java Programming</td> <td ><input type="number" id="cia2" placeholder="Enter your CIA mark"></td> <td ><input type="number" id="sem2" placeholder="Enter your SEM mark"></td> <td id="total2"></td> <td id="g2"> </td> <td id="cr2"></td> <td id="cre2"></td>
+	    </tr>
+	    <tr>
+			<td>3</td> <td>DCF</td> <td ><input type="number" id="cia3" placeholder="Enter your CIA mark"></td> <td ><input type="number" id="sem3" placeholder="Enter your SEM mark"></td> <td id="total3"></td> <td id="g3"> </td> <td id="cr3"></td> <td id="cre3"></td>
+	    </tr>
+	    <tr>
+			<td>4</td> <td>Practical: Java Programming</td> <td ><input type="number" id="cia4" placeholder="Enter your CIA mark"></td> <td ><input type="number" id="sem4" placeholder="Enter your SEM mark"></td> <td id="total4"></td> <td id="g4"> </td> <td id="cr4"></td> <td id="cre4"></td>
+	    </tr>
+	    <tr>
+			<td>5</td> <td>Practical: Applied Physics</td> <td ><input type="number" id="cia5" placeholder="Enter your CIA mark"></td> <td ><input type="number" id="sem5" placeholder="Enter your SEM mark"></td> <td id="total5"></td> <td id="g5"> </td> <td id="cr5"></td> <td id="cre5"></td>
+	    </tr>
+	    <tr>
+			<td>6</td> <td>General English - 4</td> <td ><input type="number" id="cia6" placeholder="Enter your CIA mark"></td> <td ><input type="number" id="sem6" placeholder="Enter your SEM mark"></td> <td id="total6"></td> <td id="g6"> </td> <td id="cr6"></td> <td id="cre6"></td>
+			</tr>
+	    <tr>
+			
+	    <tr>
+			<td>7</td> <td>Social Ethics (or) Religious Doctrine</td> <td ><input type="number" id="cia8" placeholder="Enter your CIA mark"></td> <td ><input type="number" id="sem8" placeholder="Enter your SEM mark"></td> <td id="total8"></td> <td id="g8"> </td> <td id="cr8"></td> <td id="cre8"></td>
+	    </tr>
+		<tr>
+			<td>8</td> <td>General Tamil - 4</td> <td ><input type="number" id="cia9" placeholder="Enter your CIA mark"></td> <td ><input type="number" id="sem9" placeholder="Enter your SEM mark"></td> <td id="total9"></td> <td id="g9"> </td> <td id="cr9"></td> <td id="cre9"></td>
+	    </tr>
+	</table>
+		<p id="result1"></p>
+		<button onclick="kjr()">GET SGPA</button>
+    </div>
+    </center>
+    <center>
+    	<h1 id="cgpa"  >CGPA Calculation Table</h1>
+    	<div id="table2bg">
+	<table border="4" id="table2" style="width:10cm;height:7cm;font-size: 0.6cm;">
+		<tr id="headt2">
+			<td>No of Sem</td> <td>SGPA</td> <td>Total credit</td>
+		</tr>
+		<tr>
+		<td>1</td> <td><input type="number" id="sgpa1" placeholder="Enter your first SEM SGPA"></td> <td><input type="number" id="credit1" value="22"></td>
+		</tr>
+		<td>2</td> <td><input type="number" id="sgpa2" placeholder="Enter your second SEM SGPA"></td> <td><input type="number" id="credit2" value="20"></td></tr><br>
+		<tr>
+		<td>3</td> <td><input type="number" id="sgpa3" placeholder="Enter Third SEM SGPA"></td> <td><input type="number" id="credit3" value="20"></td></tr>
+		<tr>
+		<td>4</td> <td><input type="number" id="sgpa4" placeholder="Enter above calculated SGPA"></td> <td><input type="number" id="credit4" value="22"></td></tr>
+	</table>
+	<p id="result2"></p>
+	<button onclick="cgpa()">GET CGPA</button>
+   </div>
+</center>
+</div>
+<script src="cgpascript.js"></script>
+</html>
